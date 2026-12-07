@@ -146,8 +146,8 @@ importers:
         specifier: ^2.1.0
         version: 2.1.0(@rsbuild/core@2.3.8)(@rspack/core@2.3.6(@swc/helpers@0.5.24))
       '@rsbuild/plugin-less':
-        specifier: ^2.0.1
-        version: 2.0.1(@rsbuild/core@2.3.8)(@rspack/core@2.3.6(@swc/helpers@0.5.24))
+        specifier: ^2.2.0
+        version: 2.2.0(@rsbuild/core@2.3.8)(@rspack/core@2.3.6(@swc/helpers@0.5.24))
       '@rsbuild/plugin-sass':
         specifier: ^2.0.1
         version: 2.0.1(@rsbuild/core@2.3.8)
@@ -1399,8 +1399,8 @@ packages:
       '@rsbuild/core':
         optional: true
 
-  '@rsbuild/plugin-less@2.0.1':
-    resolution: {integrity: sha512-YXori5KePMMRdxBJhpYgampcSdxdUj5kOCA9SWKNH2i9pl0C34xV3Qk32UhdJMVgxmKe2NQUgGrP9EbONTJFYw==}
+  '@rsbuild/plugin-less@2.2.0':
+    resolution: {integrity: sha512-elU4GNjdh+Ogqg5lyGSJ0hHO3Y1rLX4W4wwDG4Hrs6M5nsanI48/BdMV5lnyfkuFE3eForfyyjRGff2/qG76Lw==}
     peerDependencies:
       '@rsbuild/core': ^2.0.0
     peerDependenciesMeta:
@@ -4589,7 +4589,7 @@ snapshots:
       - supports-color
       - webpack
 
-  '@rsbuild/plugin-less@2.0.1(@rsbuild/core@2.3.8)(@rspack/core@2.3.6(@swc/helpers@0.5.24))':
+  '@rsbuild/plugin-less@2.2.0(@rsbuild/core@2.3.8)(@rspack/core@2.3.6(@swc/helpers@0.5.24))':
     dependencies:
       deepmerge: 4.3.1
       less: 4.9.1
